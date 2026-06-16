@@ -1,0 +1,176 @@
+/* Bước 3: Thay đổi font chữ và cỡ chữ cho toàn trang */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+}
+
+/* Bước 4: Đổi màu nền cho header */
+header {
+    background-color: #003366;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Bước 5: Đổi màu nền cho thanh điều hướng (nav) */
+nav {
+    background-color: #004080;
+    padding: 8px 0;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #ffd700;
+}
+
+/* Bước 6: Đổi màu nền và cỡ chữ cho phần nội dung chính */
+main {
+    background-color: #f4f4f4;
+    font-size: 18px;
+    padding: 20px 40px;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+main h2 {
+    color: #003366;
+}
+
+main img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 16px auto;
+}
+
+/* Bước 7: Đổi màu nền cho chân trang */
+footer {
+    background-color: #222222;
+    color: #ffffff;
+    text-align: center;
+    padding: 16px;
+    font-size: 14px;
+}
+
+/* Bước 8: Chỉnh sửa các thẻ li trong nav để hiển thị ngang */
+nav li {
+    display: inline-block;
+    width: 150px;
+}
+
+/* Bước 9: Căn giữa, đổi font và đổi màu chữ cho Tiêu đề 1 */
+h1 {
+    text-align: center;
+    font-family: "Times New Roman", Times, serif;
+    color: #ffffff;
+    margin: 0;
+    padding: 8px 0;
+}
+
+/* Bước 10: Tăng khoảng cách giữa các dòng chữ cho dễ đọc */
+p {
+    line-height: 1.6;
+}
+
+/* Form liên hệ */
+form {
+    background-color: #ffffff;
+    padding: 20px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+}
+
+form label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+    color: #003366;
+}
+
+form input,
+form textarea,
+form select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    border: 1px solid #aaaaaa;
+    border-radius: 4px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+form button {
+    margin-top: 16px;
+    background-color: #003366;
+    color: #ffffff;
+    border: none;
+    padding: 10px 24px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #004080;
+}
+
+form button:disabled {
+    background-color: #888888;
+    cursor: not-allowed;
+}
+
+/* Thông báo kết quả gửi form */
+.form-notice {
+    padding: 12px 16px;
+    border-radius: 4px;
+    margin-bottom: 16px;
+    font-size: 16px;
+}
+
+.form-success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.form-error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+}
+
+table th {
+    background-color: #003366;
+    color: #ffffff;
+    padding: 10px;
+    text-align: left;
+}
+
+table td {
+    padding: 10px;
+    border-bottom: 1px solid #cccccc;
+}
+
+table tr:nth-child(even) {
+    background-color: #e8e8e8;
+}
